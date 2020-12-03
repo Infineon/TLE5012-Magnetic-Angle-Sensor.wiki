@@ -24,6 +24,7 @@
         <td><a href="PlatformIO">PlatformIO</a></td>
         <td>guide for installing under PlatformIO</td>
     </tr>
+<!---
     <tr>
         <td>Cypress WICED</td>
         <td><a href="CW-Getting-Started">Getting Started</a></td>
@@ -44,4 +45,5 @@
         <td><a href="CW-Troubleshooting-Guide">Troubleshooting Guide</a></td>
         <td>Cypress WICED SDK trouble shooting for C++ and SPI</td>
     </tr>
+--->
 </table>

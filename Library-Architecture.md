@@ -18,7 +18,7 @@ The support for the multiple hardware platforms is then provided by each develop
 
 The specific *TLE5012B* library modules are depicted more specifically below:
 
-<img src="img/TLE5012B-arch.png" width=370>
+<img src="img/tle5012b-archs.png" width=370>
 
 In the next sections, the information of the main architecture modules for the *TLE5012B* 
 library is extended.

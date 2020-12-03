@@ -1,36 +1,36 @@
 
-List of Arduino Hall public API functions:
+List of Arduino TLE5012B public API functions:
 
-## List of the basic TLE94112 public API functions:
+## List of the basic TLE5012B public API functions:
 
-* Tle94112()
-* ~Tle94112()
+* Tle5012Ino()
 * begin()
-* end()
-* configHB()
-* configPWM()
-* getSysDiagnosis()
-* getHBOverCurrent()
-* getHBOpenLoad()
-* clearErrors()
 
-## List of TLE94112Motor public API functions:
+## List of the basic SPIC public API functions:
 
-* Tle94112Motor()
-* ~Tle94112Motor()
+* SPICIno
+* init()
+* deinit()
+* triggerUpdate()
+* sendReceive()
+## List of the basic SPI ino 3wire SSC public API functions:
+This class is needed as the SSC interface of the sensor uses MISO/MOSI as a push pull interface on one line.
+
+* SPIClass3W();
 * begin()
-* end()
-* initConnector()
-* connect()
-* disconnect()
-* setPwm()
-* setPwmFreq()
-* setActiveFreeWheeling()
-* stop()
-* coast()
-* start()
-* setSpeed()
-* getSpeed()
-* rampSpeed()
+* setCSPin()
+* sendReceiveSpi()
 
-Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API](https://infineon.github.io/DC-Motor-Control-TLE94112EL/d5/d74/group__tle94112ino.html) Doxygen docs section.
+## List of the basic GPIO public API functions:
+
+* GPIOIno();
+* init()
+* changeMode()
+* deinit()
+* read()
+* write()
+* enable()
+* disable()
+
+
+Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/db/dfd/group__tle5012ino.html) Doxygen docs section.
