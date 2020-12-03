@@ -18,6 +18,10 @@ The following hardware platforms are compatible and tested:
 Any MCU platform which has an Arduino/Genuino port like the [XMC-for-Arduino](https://github.com/Infineon/XMC-for-Arduino) should
 work (this is not tested) with this shield by using the default Arduino platform.
 Please find the datasheet of the TLE5012B [here](https://www.infineon.com/dgdl/Infineon-TLE5012B_Exxxx-DS-v02_01-EN.pdf?fileId=db3a304334fac4c601350f31c43c433f). 
+### TLE5012B Sens2Go kit pinout/breakout board
+There is a handy [pin out picture](https://raw.githubusercontent.com/infineon/assets/master/Pictures/TLE5012B_Sensor_2Go_Pin_out.png)
+<img src="https://raw.githubusercontent.com/infineon/assets/master/Pictures/TLE5012B_Sensor_2Go_Pin_out.png" width=100%>
+This pinout picture can be used for any TLE5012B Sens2Go kit (E1000,E5000,E9000) as well as for the breakout board of this PCBs.
 
 ### Sens2Go
 The Infineon TLE5012B Sens2Go evaluation kit use 3-wire SPI on board, so MISO/MOSI pin 0 and 1 are short. The Sensor PCB is
