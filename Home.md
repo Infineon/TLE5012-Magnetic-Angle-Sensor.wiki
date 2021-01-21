@@ -1,5 +1,3 @@
-# ATTENTION: this wiki is under construction
-
 Welcome to the **TLE5012-Magnetic-Angle-Sensor** wiki!
 
 This library enables the usage of the Infineon TLE5012B magnetic angle sensor for different variants of this sensor, different

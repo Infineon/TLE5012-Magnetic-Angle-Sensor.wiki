@@ -45,18 +45,21 @@ communication. It may work sometimes but it can also loos its communication. If 
 of memory especially the amount of memory for global variables can very limiting.
 
 ### Bulk Sensor
-To connect the 3-wire SSC interface to an Arduino with a 4-wire SPI interface you will need a resistor with a value between 3.3k Ohm and 10k Ohm.
-Connect the resistor between DATA and MOSI (pin 11 on an UNO). If you are connecting multiple sensors they can all share one DATA line and one resistor.
+To connect the 3-wire SSC interface to an Arduino with a 4-wire SPI interface you will need a resistor of 470 Ohm between the DATA line
+of the TLE5012B chip and combined MISO/MOSI pins of you MCU SPI interface (pin 11 on an UNO). If you are connecting multiple sensors
+they can all share one DATA line and one resistor. See the picture below of connect a bulk chip.
 The Sensor2Go evaluation board uses 3-wire SSC, so no resistor is needed between MISO and MOSI.
 
-| TLE5012B Pin | Sensor2Go Pin | Pin Function | Arduino Pin | Function | 
-|:------------:|---------------|--------------|:-----------:|----------|
-|       2      | 3 / P0.8      | SCK          |      13     | SCK      |
-|       3      | 4 / P0.9      | CSQ          |      10     | SS       |
-|       4      | 2 / P0.7      | DATA         |      12     | MISO     | 
-|              | no resistor   | resistor     |      11     | MOSI     |
-|       6      | 14 /3.3V      | Vdd          |  3.3V or 5V | Power    |
-|       7      | 15            | GND          |     GND     | Ground   |
+| TLE5012B Pin | Sensor2Go Pin | XMC 1100 Kit | Pin Function  | Arduino Pin | Function | 
+|:------------:|---------------|--------------|---------------|:-----------:|----------|
+|       2      | 3 / P0.8      | 13 / P0.7    | SCK           |      13     | SCK      |
+|       3      | 4 / P0.9      | 10 / P0.9    | CSQ           |      10     | SS       |
+|       4      | 2 / P0.7      | 12 / P1.1    | DATA R470 Ohm |      12     | MISO     |
+|              | no resistor   | 11 / P1.0    | DATA R470 Ohm |      11     | MOSI     |
+|       6      | 14 /3.3V      | Vdd          | Vdd           |  3.3V or 5V | Power    |
+|       7      | 15            | GND          | GND           |     GND     | Ground   |
+
+<img src="img/bulk_chip.png" width="50%">
 
 
 ## Interfaces and variants
