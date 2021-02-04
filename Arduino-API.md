@@ -13,6 +13,7 @@ List of Arduino TLE5012B public API functions:
 * deinit()
 * triggerUpdate()
 * sendReceive()
+
 ## List of the basic SPI ino 3wire SSC public API functions:
 This class is needed as the SSC interface of the sensor uses MISO/MOSI as a push pull interface on one line.
 

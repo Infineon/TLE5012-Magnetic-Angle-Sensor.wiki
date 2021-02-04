@@ -18,9 +18,8 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 * enable()
 * disable()
 
-Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d7/dde/classGPIO.html)
+Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d3/d5d/group__pal.html#d7/dde/classGPIO)
 ) Doxygen docs section.
-
 ### Timer PAL API
 
 * init()
@@ -32,7 +31,7 @@ Find the complete specification for each function of the GPIO PAL interface in t
 * delayMilli()
 * delayMicro()
 
-Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/dc/dea/classTimer.html) Doxygen docs section.
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d3/d5d/group__pal.html#dc/dea/classTimer) Doxygen docs section.
 
 ### SPIC PAL API
 
@@ -41,5 +40,5 @@ Find the complete specification for each function of the Timer PAL interface in 
 * triggerUpdate()
 * sendReceive()
 
-Find the complete specification for each function of the SPI interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d7/db9/classSPIC.html) Doxygen docs section.
+Find the complete specification for each function of the SPI interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d3/d5d/group__pal.html#d7/db9/classSPIC) Doxygen docs section.
 

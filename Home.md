@@ -26,8 +26,7 @@ The [TLE5012B](https://www.infineon.com/cms/en/product/evaluation-boards/tle5012
 * Supported software frameworks
     * Arduino
     * Infineon XMC1100 BootKit, XMC4700 RelaxKit
-    
-[//]: # (* Cypress WICED 43xxx)
+    * Cypress WICED 43xxx
 
 ### Wiki Sections
 

@@ -13,6 +13,8 @@ The following hardware platforms are compatible and tested:
 | Infineon XMC¹     | XMC1100 Boot Kit    | Arduino IDE or PlatformIO   | -ino        | yes     |
 |                   | XMC4700 Relax Kit   | Arduino IDE or PlatformIO   | -ino        | yes     |
 |                   | XMC4800 Relax Kit   | Arduino IDE or PlatformIO   | -ino        |         |
+| Cypress 43xxx     | CYW43907AEVAL1F     | WICED SDK                   | -wiced      | yes     |
+| Cypress PSoC 6    | CY8CPROTO-062-4343W | Modus Toolbox               | -mtb        |         |
 ¹ For breakout boards or bulk chips.
 
 Any MCU platform which has an Arduino/Genuino port like the [XMC-for-Arduino](https://github.com/Infineon/XMC-for-Arduino) should
@@ -22,6 +24,16 @@ Please find the datasheet of the TLE5012B [here](https://www.infineon.com/dgdl/I
 There is a handy [pin out picture](https://raw.githubusercontent.com/infineon/assets/master/Pictures/TLE5012B_Sensor_2Go_Pin_out.png)
 <img src="https://raw.githubusercontent.com/infineon/assets/master/Pictures/TLE5012B_Sensor_2Go_Pin_out.png" width=100%>
 This pinout picture can be used for any TLE5012B Sens2Go kit (E1000,E5000,E9000) as well as for the breakout board of this PCBs.
+#### Verified MCU Boards
+
+The library examples have been built and successfully executed on the following hardware platforms:
+
+MCU Platforms |
+---           |
+[XMC1100 Boot Kit](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc11_boot_001/#ispnTab1) |
+[XMC4700 Relax Kit for 5V Shields](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc47_relax_5v_ad_v1/) |
+[Arduino Uno Rev3](https://store.arduino.cc/arduino-uno-rev3) | 
+[Cypress CYW943907AEVAL1F Evaluation Kit](https://www.cypress.com/documentation/development-kitsboards/cyw943907aeval1f-evaluation-kit) |
 
 ### Sens2Go
 The Infineon TLE5012B Sens2Go evaluation kit use 3-wire SPI on board, so MISO/MOSI pin 0 and 1 are short. The Sensor PCB is

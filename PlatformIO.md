@@ -18,10 +18,10 @@ framework = arduino
 
 lib_deps =
 # Using a library name
-DC-Motor-Control-TLE94112EL
+DC-Motor-Control-TLE5012BEL
 
 # Using the repository URL
-    https://github.com/Infineon/DC-Motor-Control-TLE94112EL.git#master
+    https://github.com/Infineon/TLE5012-Magnetic-Angle-Sensor#master
 ```
-You can also simply take the platformio.ini file from the main *TLE94112* repo. This file includes all settings for using
+You can also simply take the platformio.ini file from the main *TLE5012B* repo. This file includes all settings for using
 this library with 
