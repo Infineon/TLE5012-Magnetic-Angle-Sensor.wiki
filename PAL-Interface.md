@@ -19,7 +19,7 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 * disable()
 
 Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://infineon.github.io/TLE5012-Magnetic-Angle-Sensor/d3/d5d/group__pal.html#d7/dde/classGPIO)
-) Doxygen docs section.
+ Doxygen docs section.
 ### Timer PAL API
 
 * init()

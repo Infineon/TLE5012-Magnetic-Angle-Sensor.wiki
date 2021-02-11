@@ -12,7 +12,7 @@ The following hardware platforms are compatible and tested:
 |                   | Leonardo            | Arduino IDE or PlatformIO   | -ino        |         |
 | Infineon XMC¹     | XMC1100 Boot Kit    | Arduino IDE or PlatformIO   | -ino        | yes     |
 |                   | XMC4700 Relax Kit   | Arduino IDE or PlatformIO   | -ino        | yes     |
-|                   | XMC4800 Relax Kit   | Arduino IDE or PlatformIO   | -ino        |         |
+|                   | XMC4800 Relax Kit   | Arduino IDE or PlatformIO   | -ino        | yes     |
 | Cypress 43xxx     | CYW43907AEVAL1F     | WICED SDK                   | -wiced      | yes     |
 | Cypress PSoC 6    | CY8CPROTO-062-4343W | Modus Toolbox               | -mtb        |         |
 ¹ For breakout boards or bulk chips.

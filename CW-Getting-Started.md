@@ -8,7 +8,7 @@ Name         | Picture |
 ---          |---      |
 [CYW943907AEVAL1F Evaluation Kit](https://www.cypress.com/documentation/development-kitsboards/cyw943907aeval1f-evaluation-kit) |<img src="img/CYW943907AEVAL1F-eval-kit.jpg" height="80px"> |
 TLE5012B |<img src="img/TLE5012B_breakout.png" style="max-width:100%;" width="100"> <img src="img/TLE_5012B_DSO-8-16_plain.jpg" style="max-width:100%;" width="75"> |
-a Magnet |<img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="100"> |
+a Magnet |<img src="img/TLx5012B-Exxxx_Button.jpg_109742856.jpg" width="50"> |
 Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Evaluation Kit
 
 ### Required Software
